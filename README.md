@@ -18,7 +18,20 @@ My approach combines networking, software and infrastructure to design, integrat
 
 ## Selected engineering work
 
-**Distributed Infrastructure Monitoring** — Professional experience integrating heterogeneous infrastructure, remote connectivity, telemetry and operational monitoring. Technical leadership and customer-facing engineering.
+### ENG-001 — Distributed Infrastructure Monitoring System
+
+Led a five-member engineering team in the design,
+integration and production delivery of a centralized
+multi-vendor monitoring platform across 20 distributed
+data center sites.
+
+**Engineering focus:** Network architecture, VPN,
+SNMP, MQTT, cloud infrastructure and systems integration.
+
+**Technology stack:** Google Cloud, Linux, Python,
+Flask, Node.js, React, Firestore and PostgreSQL.
+
+[Explore the engineering case study →](https://github.com/eduardoleon12c/engineering-case-studies/tree/main/case-studies/ENG-001)
 
 **UAV Systems Integration** — Academic engineering project combining flight control, embedded computing, wireless telemetry, camera communication and ground control software.
 
