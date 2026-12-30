@@ -33,7 +33,16 @@ Flask, Node.js, React, Firestore and PostgreSQL.
 
 [Explore the engineering case study →](https://github.com/eduardoleon12c/engineering-case-studies/tree/main/case-studies/ENG-001)
 
-**UAV Systems Integration** — Academic engineering project combining flight control, embedded computing, wireless telemetry, camera communication and ground control software.
+### ENG-002 — TeleFireGuardIA
+
+UAV-based wildfire monitoring prototype integrating
+embedded systems, wireless communications, MAVLink
+telemetry, ground control software and computer vision.
+
+**Technologies:** Python, Django, React, PostgreSQL,
+MAVLink, WebSockets, ArduPilot and FPV.
+
+[Read engineering case study](https://github.com/eduardoleon12c/engineering-case-studies/tree/main/case-studies/ENG-002)
 
 **Cellular IoT & Remote Telemetry** — Professional experience integrating cellular routers, IP networks and VPN connectivity for remote monitoring, including connectivity testing and troubleshooting.
 
