@@ -1,6 +1,8 @@
 <!-- Engineering Logbook | Personal profile -->
 ![Eduardo León — Systems Integration Engineer. Engineering connected systems.](assets/banner.svg)
 
+**[Engineering Portfolio](https://eduardoleon12c.github.io/)** · [Engineering Case Studies](https://github.com/eduardoleon12c/engineering-case-studies) · [LinkedIn](https://www.linkedin.com/in/eduardo-le%C3%B3n-castillo/)
+
 ## About me
 
 I'm a Telematics Engineer based in Mexico City, Mexico, with professional experience in telecommunications, network infrastructure, distributed monitoring, IoT connectivity and software integration.
